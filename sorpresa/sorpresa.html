@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para ti, mi amor</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root { --noche:#3b0d24; --vino:#8c1c45; --rosa:#f7b6c8; --papel:#fff6f8; --tinta:#3a1a28; }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; background:linear-gradient(160deg,var(--noche),var(--vino)); background-attachment:fixed; color:var(--tinta); font:18px/1.8 Lora, Georgia, serif; overflow-x:hidden; }
+  h1, h2, .firma { font-family:'Dancing Script', cursive; line-height:1.2; }
+  #portada { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:var(--papel); padding:24px; }
+  h1 { font-size:clamp(2.6rem,9vw,4.5rem); margin:0; }
+  button { margin-top:32px; font:inherit; background:var(--rosa); color:var(--noche); border:0; border-radius:40px; padding:14px 34px; cursor:pointer; animation:latido 1.4s infinite; }
+  @keyframes latido { 50% { transform:scale(1.07); } }
+  main { display:none; max-width:680px; margin:40px auto; padding:clamp(24px,6vw,56px); background:var(--papel); border-radius:6px; box-shadow:0 20px 60px #0006; }
+  main.abierta { display:block; animation:abrir 1.2s ease; }
+  @keyframes abrir { from { opacity:0; transform:translateY(40px); } }
+  h2 { color:var(--vino); font-size:2.2rem; margin:40px 0 8px; }
+  .firma { font-size:2rem; text-align:right; color:var(--vino); }
+  .foto { margin:40px auto; max-width:380px; background:#fff; padding:14px 14px 10px; border:2px solid var(--rosa); box-shadow:0 14px 34px #8c1c4555; transform:rotate(-2deg); text-align:center; }
+  .foto img, .hueco { width:100%; aspect-ratio:4/5; object-fit:cover; display:block; }
+  .hueco { display:flex; flex-direction:column; justify-content:center; background:var(--rosa); color:var(--vino); }
+  .hueco[hidden] { display:none; }
+  figcaption { font:600 1.6rem 'Dancing Script', cursive; color:var(--vino); margin-top:8px; }
+  .corazon { position:fixed; bottom:-40px; color:var(--rosa); pointer-events:none; animation:subir linear forwards; }
+  @keyframes subir { to { transform:translateY(-110vh) rotate(30deg); opacity:0; } }
+  .marco { position:fixed; inset:0; pointer-events:none; z-index:2; }
+  .marco span { position:absolute; color:var(--rosa); font-size:clamp(18px,3.5vw,34px); transform:translate(-50%,-50%); text-shadow:0 0 10px #f7b6c8aa; animation:brillo 2s ease-in-out infinite; }
+  @keyframes brillo { 50% { opacity:.4; scale:.8; } }
+  @media (prefers-reduced-motion:reduce) { button, main.abierta { animation:none; } .corazon { display:none; } .marco span { animation:none; } }
+
+  /* Foto entera, sin recortes */
+  .foto { max-width:min(100%,440px); border-radius:8px; position:relative; }
+  .foto img { width:100%; height:auto; aspect-ratio:auto; max-height:75vh; object-fit:contain; }
+  .foto img[hidden] { display:none; }
+  .foto::before, .foto::after { position:absolute; font-size:2.4rem; line-height:1; }
+  .foto::before { content:"🌹"; top:-18px; left:-12px; }
+  .foto::after { content:"💞"; bottom:-14px; right:-12px; }
+  /* Decoración */
+  main { margin:48px auto; width:calc(100% - 56px); border:3px double var(--rosa); }
+  #portada::before { content:"💌"; font-size:4rem; }
+  .firma::after { content:" 💘"; }
+</style>
+</head>
+<body>
+
+<div class="marco" aria-hidden="true"></div>
+
+<section id="portada">
+  <h1>Para mi bebe tiquitita</h1>
+  <p>Abrelo amor, es una sorpresita.</p>
+  <button id="abrir">Abrir sorpresita ♥</button>
+</section>
+
+<main id="carta">
+  <h2>Mi amor, <span class="nombre"></span></h2>
+  <p>Amor, desde el día que te conocí en el parque y te di esa rosa, mi vida solo ha ido a mejor ya que te conocí a ti, el amor de mi vida, y con el que espero estar toda mi vida, ya que me haces tan feliz que no sería capaz de imaginarme una vida sin ti, no me arrepiento nada de haberte dado esa flor aquel dia y de empezar a hablar contigo, quién diría que gracias a eso estaríamos los dos juntos compartiendo momentos tan felices.</p>
+  <p>Me acuerdo el día que te pedí ser mi novia, un 30 de enero, ese fue el mejor día de mi vida, aunque estaba muy nervioso, porque no sabía que ibas a decirme, yo tenía muy claro que ibas a ser tú la mujer con la que iba a compartir todos los momentos de mi vida, tanto los buenos, como los malos, y así ha sido, porque te quiero demasiado y por muy mal que lo pasemos a veces, yo siempre voy a estar para ti amor, con todo lo que he dado por ti para verte feliz, como no te voy a querer, si para mí tu felicidad es lo más valioso del mundo, bueno, tú en si eres lo más valioso del mundo, y me gastaría lo que sea solo por verte feliz aunque sea una vez más, porque solo con ver tu sonrisa, yo ya soy el hombre más feliz del mundo, no me hace falta nada más en la vida </p>
+  <p>Amor, recuerda que siempre que te pase algo, aquí me tienes a mí para lo que sea, puedes llorar en mis brazos, reirte conmigo, contarme cualquier cosa que te pase, compartir momentos de felicidad, ya que para mi todos tus motivos de felicidad también son los míos, porque si tu eres feliz yo lo soy más todavía contigo a mi lado, aquí me tienes para contarme lo que sea amor, que yo voy a estar encantado siempre de escucharte y de apoyarte en lo que sea,porque somos una pareja y eres la persona que mas amo en el mundo entero</p>
+
+  <figure class="foto">
+    <img src="foto.jpg" alt="Te amo" onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+    <div class="hueco" hidden>♥<br>Aquí va nuestra foto</div>
+    <figcaption>Cada dia que pasa te necesito mas conmigo♥</figcaption>
+  </figure>
+
+  <p class="firma">Te quiero muchísimo,<br><span id="yo"></span></p>
+</main>
+
+<script>
+  // CAMBIA AQUÍ LOS NOMBRES
+  const SU_NOMBRE = "mofletona";
+  const TU_NOMBRE = "tu gordi";
+
+  document.querySelector(".nombre").textContent = SU_NOMBRE;
+  document.getElementById("yo").textContent = TU_NOMBRE;
+
+  function corazon() {
+    const c = document.createElement("span");
+    c.className = "corazon";
+    c.textContent = ["♥","♡","✿","✦","💕","🌹","🌸","💖"][Math.floor(Math.random() * 8)];
+    c.style.left = Math.random() * 95 + "vw";
+    c.style.fontSize = 14 + Math.random() * 24 + "px";
+    c.style.animationDuration = 5 + Math.random() * 5 + "s";
+    document.body.appendChild(c);
+    setTimeout(() => c.remove(), 10000);
+  }
+
+  document.getElementById("abrir").addEventListener("click", () => {
+    document.getElementById("portada").style.display = "none";
+    document.getElementById("carta").classList.add("abierta");
+  });
+
+  // Flotan desde el principio
+  setInterval(corazon, 450);
+
+  // Marco de corazones alrededor de la pantalla
+  const marco = document.querySelector(".marco");
+  function poner(x, y, i) {
+    const h = document.createElement("span");
+    h.textContent = i % 2 ? "♡" : "♥";
+    h.style.left = x;
+    h.style.top = y;
+    h.style.animationDelay = i * 0.15 + "s";
+    marco.appendChild(h);
+  }
+  for (let i = 0; i <= 10; i++) {
+    const p = 3 + i * 9.4 + "%";
+    poner(p, "18px", i);
+    poner(p, "calc(100% - 18px)", i);
+    if (i > 0 && i < 10) {
+      poner("14px", p, i);
+      poner("calc(100% - 14px)", p, i);
+    }
+  }
+</script>
+</body>
+</html>
